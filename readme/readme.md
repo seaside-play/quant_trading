@@ -37,14 +37,3 @@ quant_trade/
 └── result/                # 回测输出报表、图片
 
 
-# 关键目录职责说明（贴合你之前学的知识点）
-1. src/data
-存放读取收盘价、np.log()、np.diff() 对数收益、数据清洗代码
-2. src/factors/volatility.py
-日波动率、月波动率、年化 vol = std * sqrt (250) 计算代码
-3. src/utils/math_tool.py
-封装np.convolve滑动加权、滚动均值、方差、变异系数 CV
-4. src/backtest/metrics.py
-计算夏普比率、年化收益、最大回撤、变异系数 σ/μ
-5. config
-统一管理窗口 N、交易日 250、手续费、起止时间，硬编码不写代码里

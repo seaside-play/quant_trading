@@ -75,19 +75,21 @@ Python 量化交易工程标准目录结构（通用 + 量化专用两套模板�
 # 配套规范文件说明
 1. requirements.txt
 
-numpy
-pandas
-pyyaml
-matplotlib
-scipy
+        plaintext
+        numpy
+        pandas
+        pyyaml
+        matplotlib
+        scipy
+
 2. .gitignore
 
-    *.csv
-    *.png
-    data/cache/
-    logs/
-    __pycache__/
-*.pyc
+        *.csv
+        *.png
+        data/cache/
+        logs/
+        __pycache__/
+        *.pyc
 # 导入规范（工程化核心）
 加setup.py后，任意文件统一导入，不用管目录层级：
 python

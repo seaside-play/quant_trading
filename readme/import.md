@@ -1,3 +1,5 @@
+Q:如何防止循环导入
+
 分步讲清楚 from A import B 完整含义
 1. 先拆分语法
 python
