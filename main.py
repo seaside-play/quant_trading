@@ -15,4 +15,6 @@ if __name__ == '__main__':
 
     file_name = "./data/raw/demo_data_from_baostock.csv"
     test = TestNumpyMA(file_name=file_name, N=5)
-    test.test_sma()
+    # test.test_sma()
+    # test.test_exp()
+    test.test_ema()
