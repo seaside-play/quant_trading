@@ -13,5 +13,6 @@ if __name__ == '__main__':
     # load_price_from_baostock("sz.000034", "2026-01-01", "2026-07-02")
     # load_demo_data_from_baostock()
 
-    test = TestNumpyMA()
-    test.test_ma()
+    file_name = "./data/raw/demo_data_from_baostock.csv"
+    test = TestNumpyMA(file_name=file_name, N=5)
+    test.test_sma()
